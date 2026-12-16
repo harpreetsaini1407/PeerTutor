@@ -1,0 +1,18 @@
+# Build output
+target/
+*.class
+
+# Local SQLite database and backups (contains student data)
+peertutor.db
+peertutor.db-shm
+peertutor.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
